@@ -3,7 +3,7 @@
 ## Welcome to the BackEnd wiki!
 ![APLogo-20-20_2](https://user-images.githubusercontent.com/26888247/182325156-275b44f2-0d77-405b-b898-463cef1e41da.png)
 ### Objetivo
-:memo: Desarrollar una aplicación web **Full Stack**, que mostrará:    
+📝 Desarrollar una aplicación web **Full Stack**, que mostrará:    
 
 * tus datos personales,  
 * estudios cursados,
