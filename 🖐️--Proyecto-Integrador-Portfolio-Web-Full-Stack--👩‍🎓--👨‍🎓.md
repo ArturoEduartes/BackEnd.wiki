@@ -1,5 +1,5 @@
 # Curso FullStack Developer #YoProgramo - Argentina Programa
-
+![APLogo-20-20](https://user-images.githubusercontent.com/26888247/182289780-e6525020-585c-4e0d-82e2-584ed048184d.png)
 ## Welcome to the BackEnd wiki!
 ### Objetivo
 :memo: Desarrollar una aplicación web **Full Stack**, que mostrará:    
@@ -23,5 +23,5 @@ y que te evaluemos, puedas publicar el portfolio web y usarlo como carta de pres
 
 Archivos importantes  
 
-![APLogo-20-20](https://user-images.githubusercontent.com/26888247/182289780-e6525020-585c-4e0d-82e2-584ed048184d.png)
+
 
