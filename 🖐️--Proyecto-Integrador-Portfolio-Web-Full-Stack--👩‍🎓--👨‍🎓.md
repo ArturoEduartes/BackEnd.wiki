@@ -1,4 +1,4 @@
-![APLogo-20-20](https://user-images.githubusercontent.com/26888247/182289780-e6525020-585c-4e0d-82e2-584ed048184d.png)
+![APLogo-20-20_1](https://user-images.githubusercontent.com/26888247/182323384-2efdeb00-4b7a-4d6f-8418-37a69ebd3b88.png)
 # Curso FullStack Developer #YoProgramo - Argentina Programa
 ## Welcome to the BackEnd wiki!
 ### Objetivo
